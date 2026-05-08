@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Projektit - Joona Mikkola</title>
+    <link rel="stylesheet" href="tyylit.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     <!-- yläpalkki -->
+    <div class="navbar">
+        <h1>Joona Mikkola Portfolio</h1>
+        <div class="nav-links">
+            <a href="index.html">Etusivu</a>
+            <a href="projektit.html">Projektit</a>
+            <a href="yhteystiedot.html">Yhteystiedot</a>
+        </div>
+    </div>
+    
+     <!-- sivunsisältö -->
+    <h2>Minun projektini</h2>
+    <p>Projekteja ei vielä ole :(</p>
+    
+     <!-- Somekuvakkeet -->
+    <div class="some-container">
+        <a href="https://github.com/JoonaMi22" target="_blank" class="some-linkki" onclick="return vahvistaSiirtyminen()">
+            <i class="fab fa-github"></i>
+        </a>
+        <!-- En ole vielä luonu linkedin profiilia -->
+        <a href="https://linkedin.com" target="_blank" class="some-linkki" onclick="return vahvistaSiirtyminen()">
+            <i class="fab fa-linkedin"></i>
+        </a>
+    </div>
+    
+    <script>
+        function vahvistaSiirtyminen() {
+            return confirm("Haluatko poistua sivustolta?");
+        }
+    </script>
+</body>
+</html>

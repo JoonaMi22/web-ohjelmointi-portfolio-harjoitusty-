@@ -1,0 +1,163 @@
+/*  fontit Google Fontsista */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/*Koko sivuston perusasetukset */
+body {
+    font-family: 'Playfair Display', sans-serif;
+    background-color: #2b3a27;
+    margin: 0;
+    padding: 0;
+}
+
+/*Yläpalkki */
+.navbar {
+    background-color: #80ad5e;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.navbar h1 {
+    font-family: 'Montserrat', cursive;
+    font-size: 36px;
+    letter-spacing: 2px;
+    font-weight: normal;
+    color: white;
+    margin: 0 0 15px 0;
+}
+
+/*Navigointilinkit */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #98c097;
+}
+
+/*Muut otsikot */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+}
+
+/*Some-kuvakkeet */
+.some-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.some-linkki {
+    color: #ffffff;
+    font-size: 35px;
+    margin-left: 15px;
+    transition: transform 0.3s, color 0.3s;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.some-linkki:hover {
+    transform: scale(1.1);
+}
+
+.some-linkki:hover .fa-github {
+    color: #24292e;
+}
+
+.some-linkki:hover .fa-linkedin {
+    color: #0077b5;
+}
+
+h2, p {
+    text-align: center;
+}
+
+h2 {
+    color: #c5ddca;  /* Otsikko */
+}
+
+p {
+    color: #c5ddca;  /* Kappale  */
+}
+
+/* Lomakkeen tyylit */
+#contactForm {
+    display: flex;
+    flex-direction: column;  /* Asettelee elementit pystysuunnassa */
+    gap: 15px;               /* Väli elementtien välillä */
+    max-width: 500px;        /* Lomakkeen leveys */
+    margin: 0 auto;          /* Keskittää lomakkeen */
+}
+
+/* Syöttökenttien tyylit */
+#contactForm input,
+#contactForm textarea {
+    resize: none;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+/* Lähetä-napin tyylit */
+#contactForm button {
+    background-color: #80ad5e;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contactForm button:hover {
+    background-color: #98c097;
+}
+
+/* Taitokuvien koko */
+.skill-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;  /* Säilyttää kuvasuhteet */
+}
+
+.skills-icons {
+    display: flex;
+    justify-content: center;  /* Keskittää vaakasuunnassa */
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.skill-icon {
+    text-align: center;
+}
+
+.skill-img {
+    display: block;  /* Varmistaa että kuva on lohkoelementti */
+    margin-left: auto;   /* Keskittää kuvan */
+    margin-right: auto;  /* Keskittää kuvan */
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.skill-icon span {
+    display: block;  /* Teksti omalle riville */
+    margin-top: 10px;
+}
